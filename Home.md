@@ -4,16 +4,19 @@
 `.config.json`
 ``` json
 {
-  "outputDirectory": "build" // スラッシュは不要
+  "outputDirectory": ""
 }
+// ex. "build"
+// スラッシュは不要
 ```
 
 **BrowserSync立ち上げホストを設定**  
 `.config.json`
 ``` json
 {
-  "host": "" // ex."192.1.1.1"
+  "host": ""
 }
+// ex. 192.1.1.1
 ```
 
 **EJS利用時の環境変数を設定**  
