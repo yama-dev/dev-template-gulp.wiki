@@ -4,7 +4,7 @@
 `.config.json`
 ``` json
 {
-  "outputDirectory": "build"
+  "outputDirectory": "build" // スラッシュは不要
 }
 ```
 
@@ -12,7 +12,7 @@
 `.config.json`
 ``` json
 {
-  "host": "192.1.1.1"
+  "host": "" // ex."192.1.1.1"
 }
 ```
 
