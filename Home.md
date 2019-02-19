@@ -7,7 +7,7 @@
   "outputDirectory": ""
 }
 // ex. "build/"
-// 末尾のスラッシュは不要
+// 末尾にスラッシュを付ける
 ```
 
 **BrowserSync立ち上げホストを設定**  
