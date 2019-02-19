@@ -6,8 +6,8 @@
 {
   "outputDirectory": ""
 }
-// ex. "build"
-// スラッシュは不要
+// ex. "build/"
+// 末尾のスラッシュは不要
 ```
 
 **BrowserSync立ち上げホストを設定**  
@@ -16,7 +16,7 @@
 {
   "host": ""
 }
-// ex. 192.1.1.1
+// ex. 127.0.0.1:3000
 ```
 
 **EJS利用時の環境変数を設定**  
@@ -32,19 +32,28 @@
     "site_share_text": "シェアテキスト",
     "pages": [
       {
-        "slug":"top",
+        "slug":"",
         "name":"TOP",
-        "path":"/"
+        "path":"/",
+        "message":"this is top page !"
       },
       {
         "slug":"news",
         "name":"NEWS",
-        "path":"/news/"
+        "path":"/news/",
+        "message":"this is news page !!"
+      },
+      {
+        "slug":"news/detail",
+        "name":"NEWS - detail",
+        "path":"/news/detail/",
+        "message":"this is news detail page !!!"
       },
       {
         "slug":"about",
         "name":"ABOUT",
-        "path":"/about/"
+        "path":"/about/",
+        "message":"this is about page !!"
       }
     ]
   }
