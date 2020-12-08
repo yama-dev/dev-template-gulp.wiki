@@ -59,3 +59,27 @@
   }
 }
 ```
+
+---
+
+**サンプル**  
+``` json
+{
+  "inputDirectory": "src/",
+  "outputDirectory": "dist/",
+  "host": "",
+  "sourcemaps": true,
+  "webpack": false,
+  "php": false,
+  "twig": false,
+  "ejs": {
+    "site_title": "",
+    "site_url": "",
+    "site_description": "",
+    "site_copy": "",
+    "site_share_image": "",
+    "site_share_text": "",
+    "pages": []
+  }
+}
+```
