@@ -68,10 +68,11 @@
   "inputDirectory": "src/",
   "outputDirectory": "dist/",
   "host": "",
-  "sourcemaps": true,
+  "sourcemaps": false,
   "webpack": false,
   "php": false,
   "twig": false,
+  "webpackConfig": "webpack.config.js",
   "ejs": {
     "site_title": "",
     "site_url": "",
