@@ -63,6 +63,7 @@
 ---
 
 **サンプル**  
+`.config.json`
 ``` json
 {
   "inputDirectory": "src/",
