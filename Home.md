@@ -85,3 +85,37 @@
   }
 }
 ```
+
+---
+
+Sassの出力オプション
+
+``` json
+{
+  "cssMin": false,
+  "cssSortPropaty": true,
+  "cssMergeMediaQuery": true,
+}
+```
+
+`cssMin`
+
+CSSの圧縮
+
+初期値：false　※CSSを圧縮する。  
+参考文献：https://github.com/cssnano/cssnano
+
+
+`cssSortPropaty`
+
+プロパティの並び替え
+
+初期値：true ※プロパティを並び替える。  
+参考文献：https://github.com/Siilwyn/css-declaration-sorter
+
+`cssMergeMediaQuery`
+
+MediaQueryをまとめる
+
+初期値：true ※mediaqueryをマージする。  
+参考文献：https://github.com/SassNinja/postcss-combine-media-query
